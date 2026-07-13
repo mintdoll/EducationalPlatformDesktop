@@ -35,7 +35,7 @@ Backend-сервис, база данных и Docker-окружение был�
 ## Screenshots
 ![Login screen](EducationalPlatformDesktop/assets/screenshots/login.png)
 ![Home screen](EducationalPlatformDesktop/assets/screenshots/home.png)
-![Courses screen](EducationalPlatformDesktop/assets/screenshots/course.png)
+![Courses screen](EducationalPlatformDesktop/assets/screenshots/courses.png)
 ![Lesson screen](EducationalPlatformDesktop/assets/screenshots/lesson.png)
 ![Test screen](EducationalPlatformDesktop/assets/screenshots/test.png)
 ![Progress screen](EducationalPlatformDesktop/assets/screenshots/progress.png)
