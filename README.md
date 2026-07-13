@@ -33,11 +33,11 @@ Backend-сервис, база данных и Docker-окружение был�
 - Реализовала интерфейсы для курсов, уроков, тестов, прогресса и сертификатов
 
 ## Screenshots
-![Login screen](assets/screenshots/login.png)
-![Home screen](assets/screenshots/home.png)
-![Courses screen](assets/screenshots/courses.png)
-![Lesson screen](assets/screenshots/lesson.png)
-![Test screen](assets/screenshots/test.png)
-![Progress screen](assets/screenshots/progress.png)
-![Certificate screen](assets/screenshots/certificate.png)
-![Profile screen](assets/screenshots/profile.png)
+![Login screen](EducationalPlatformDesktop/assets/screenshots/login.png)
+![Home screen](EducationalPlatformDesktop/assets/screenshots/home.png)
+![Courses screen](EducationalPlatformDesktop/assets/screenshots/course.png)
+![Lesson screen](EducationalPlatformDesktop/assets/screenshots/lesson.png)
+![Test screen](EducationalPlatformDesktop/assets/screenshots/test.png)
+![Progress screen](EducationalPlatformDesktop/assets/screenshots/progress.png)
+![Certificate screen](EducationalPlatformDesktop/assets/screenshots/certificate.png)
+![Profile screen](EducationalPlatformDesktop/assets/screenshots/profile.png)
